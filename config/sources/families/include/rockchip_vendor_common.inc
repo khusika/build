@@ -23,7 +23,7 @@ function rockchip_vendor_kernel_config() {
 			exit_with_error "rockchip_vendor_kernel_config: unknown vendor BRANCH '${BRANCH}'"
 			;;
 	esac
-	declare -g KERNELSOURCE='https://github.com/armbian/linux-rockchip.git'
+	declare -g KERNELSOURCE='https://github.com/khusika/linux-rockchip.git'
 	declare -g KERNELPATCHDIR="${1:-"rk35xx-vendor"}-${KERNEL_MAJOR_MINOR}"
 	declare -g -i KERNEL_GIT_CACHE_TTL=120 # 2 minutes; this is a high-traffic repo
 }

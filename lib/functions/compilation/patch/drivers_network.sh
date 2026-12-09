@@ -444,11 +444,11 @@ driver_rtl8852bs() {
 	if linux-version compare "${version}" ge 6.1 && [[ "${LINUXFAMILY}" == spacemit || "${LINUXFAMILY}" == rk35xx || "${LINUXFAMILY}" == rockchip64 ]]; then
 
 		# Attach to specific commit
-		local rtl8852bs_ver='commit:2a25c17e35d3ec4c833f9aa66dfac0837d567b58' # Commit date: Nov 3rd, 2026 (please update when updating commit ref)
+		local rtl8852bs_ver='commit:027237c13a5a742f77be1aa1532cd98faee45042' # Commit date: Nov 3rd, 2026 (please update when updating commit ref)
 
 		display_alert "Adding" "Wireless drivers for Realtek 8852BS SDIO chipset ${rtl8852bs_ver}" "info"
 
-		fetch_from_repo "$GITHUB_SOURCE/armbian/wifi-rtl8852bs" "rtl8852bs" "${rtl8852bs_ver}" "yes" # https://github.com/armbian/wifi-rtl8852bs
+		fetch_from_repo "$GITHUB_SOURCE/khusika/wifi-rtl8852bs" "rtl8852bs" "${rtl8852bs_ver}" "yes" # https://github.com/armbian/wifi-rtl8852bs
 		cd "$kerneldir" || exit
 		rm -rf "$kerneldir/drivers/net/wireless/realtek/rtl8852bs"
 		mkdir -p "$kerneldir/drivers/net/wireless/realtek/rtl8852bs/"
@@ -552,11 +552,11 @@ driver_uwe5622() {
 	if linux-version compare "${version}" ge 5.15 && [[ "$LINUXFAMILY" == sun* || "$LINUXFAMILY" == rockchip64 || "$LINUXFAMILY" == rk35xx ]]; then
 
 		# Attach to specific commit
-		local uwe5622ver='commit:5c07ece40fdb6868fc6e013afb24c9fd02a3fb46' # Commit date: Nov 30th, 2026 (please update when updating commit ref)
+		local uwe5622ver='commit:0d79b10d01d832f27ee1644977fcaa9cfcf54ae3' # Commit date: Nov 30th, 2026 (please update when updating commit ref)
 
 		display_alert "Adding" "Wireless drivers for Unisoc uwe5622 driver ${uwe5622ver}" "info"
 
-		fetch_from_repo "$GITHUB_SOURCE/armbian/uwe5622" "uwe5622" "${uwe5622ver}" "yes" # https://github.com/armbian/uwe5622
+		fetch_from_repo "$GITHUB_SOURCE/khusika/uwe5622" "uwe5622" "${uwe5622ver}" "yes" # https://github.com/armbian/uwe5622
 		cd "$kerneldir" || exit
 
 		rm -rf "$kerneldir/drivers/net/wireless/uwe5622"
