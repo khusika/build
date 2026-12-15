@@ -557,7 +557,7 @@ driver_uwe5622() {
 	if linux-version compare "${version}" ge 5.15 && [[ "$LINUXFAMILY" == sun* || "$LINUXFAMILY" == rockchip64 || "$LINUXFAMILY" == rk35xx ]]; then
 
 		# Attach to specific commit
-		local uwe5622ver='commit:5c07ece40fdb6868fc6e013afb24c9fd02a3fb46' # Commit date: Nov 30th, 2026 (please update when updating commit ref)
+		local uwe5622ver='commit:42f2b31c8e10364213c3b284f87e8ae0fe70dd39' # Commit date: Dec 10th, 2026 (please update when updating commit ref)
 
 		display_alert "Adding" "Wireless drivers for Unisoc uwe5622 driver ${uwe5622ver}" "info"
 
