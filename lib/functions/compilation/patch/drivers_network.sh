@@ -48,7 +48,7 @@ driver_wifi_injection() {
 # Sets armbian_drivers_dir. The caller declares that variable.
 function kernel_drivers_fetch_armbian_drivers() {
 	# Attach to specific commit (is branch:main)
-	local armbian_drivers_ver='commit:3e78160447f1a3bd000d8381200ba6442f845b90' # Commit date: Dec 21st 2026 (please update when updating commit ref)
+	local armbian_drivers_ver='commit:9b462ae09f8ed9ec48ad1ed986b3b1f0f0f6d2d0' # Commit date: Dec 21st 2026 (please update when updating commit ref)
 
 	fetch_from_repo "$GITHUB_SOURCE/armbian/drivers" "armbian-drivers" "${armbian_drivers_ver}" "yes" # https://github.com/armbian/drivers
 	armbian_drivers_dir="${SRC}/cache/sources/armbian-drivers/${armbian_drivers_ver#*:}"
